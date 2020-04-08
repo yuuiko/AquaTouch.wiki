@@ -37,7 +37,7 @@ Extension style layouts focus on the App's native Touch Bar.
 - Avoid using a scrollable container. If this is used, it should only be for a list menu and also should feel right-aligned.
 - The same rules apply as normal setups, but no buttons should be aligned to the left except for an X button where a scrollable container is used. 
 
-Groups:
+**Groups:**
 - Groups must have a "> BACK" button with the group name on it
 - Groups within groups must have stacked back buttons, "> GROUP 1", "> THIS GROUP", where each closes the labelled group. (e.g. the "GROUP 1" button will close all groups and return to level 0, whereas "THIS GROUP" will return to "GROUP 1".)
 - It is recommended that the internals of a group has a color scheme that matches the button that opened the group.
